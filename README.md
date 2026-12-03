@@ -1,7 +1,7 @@
 # Hi 👋, I'm Ashen Hansaka
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0A7BFF&center=true&vCenter=true&width=600&lines=Electrical+Engineering+Undergraduate;Interested+in+Power+Systems+Reneawable+Energy" alt="Typing SVG" /> </p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0A7BFF&center=true&vCenter=true&width=600&lines=Electrical+Engineering+Undergraduate;Interested+in+Power+Systems;Renewable+Energy" alt="Typing SVG" /> </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hansakapva&label=Profile+views&color=0A7BFF&style=flat" alt="profile views" />
@@ -58,15 +58,6 @@ A project focused on predicting the transient stability of the IEEE 39-bus power
 - Developed a Random Forest model using Python and scikit-learn.
 - Evaluated the model using different classification metrics.
 - Developed a tool to predict the stability of new simulation cases.
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hansakapva&show_icons=true&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansakapva&layout=compact&hide_border=true" /> </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=hansakapva&hide_border=true" /> </p>
 
 ## 💡 Areas of Interest
 
