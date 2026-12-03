@@ -1,7 +1,7 @@
 # Hi 👋, I'm Ashen Hansaka
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0A7BFF&center=true&vCenter=true&width=600&lines=Electrical+Engineering+Undergraduate;Interested+in+Power+Systems;Exploring+Machine+Learning;Learning+and+Building+New+Things" alt="Typing SVG" /> </p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0A7BFF&center=true&vCenter=true&width=600&lines=Electrical+Engineering+Undergraduate;Interested+in+Power+Systems+Reneawable+Energy" alt="Typing SVG" /> </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hansakapva&label=Profile+views&color=0A7BFF&style=flat" alt="profile views" />
@@ -16,8 +16,7 @@
 - ⚡ I'm an Electrical Engineering undergraduate at the University of Moratuwa.
 - 🔌 Interested in power systems, electrical engineering, and emerging technologies.
 - 🧠 Exploring the use of machine learning and data analytics in power systems.
-- 📚 Currently working on a transient stability prediction project using Random Forest and PSS/E.
-- 🌱 Always interested in learning new technologies and improving my technical skills.
+
 
 ## 🛠️ Tools & Technologies
 
